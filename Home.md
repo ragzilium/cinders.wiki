@@ -1,0 +1,1 @@
+A gaming community built on the factor of having fun, making friends, and helping others enjoy the entertainment of a game.
